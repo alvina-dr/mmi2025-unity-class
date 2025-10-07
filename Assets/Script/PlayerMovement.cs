@@ -3,7 +3,6 @@ using UnityEngine.InputSystem;
 
 public class PlayerMovement : MonoBehaviour
 {
-
     public Vector2 Direction;
     public Rigidbody2D Rigidbody;
     public float WalkSpeed;
